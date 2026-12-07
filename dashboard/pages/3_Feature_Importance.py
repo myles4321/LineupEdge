@@ -23,7 +23,7 @@ REPORTS = pathlib.Path(__file__).parent.parent.parent / "reports"
 # ---------------------------------------------------------------------------
 
 _ROW_RE = re.compile(
-    r"^\s*\d+\.\s+(\S+)\s+\|\s+([\d.]+)\s+\|\s+([\d.]+)"
+    r"^\s*\d+\s+(\S+)\s+([\d.]+)\s+([\d.]+)\s+([\d.]+)\s+([\d.]+)%"
 )
 
 _GROUP_MAP = {
@@ -64,7 +64,7 @@ def load_features() -> pd.DataFrame | None:
         m = _ROW_RE.match(line)
         if not m:
             continue
-        name, xgb_imp, uni_score = m.group(1), float(m.group(2)), float(m.group(3))
+        name, xgb_imp, uni_score = m.group(1), float(m.group(4)), float(m.group(2))  # combined=g4, fscore=g2
         if xgb_imp == 0.0:
             continue
         label, colour = _group(name)

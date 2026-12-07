@@ -281,7 +281,7 @@ def _plot_final_calibration(engine) -> pathlib.Path | None:
     if not t2_df.empty:
         # Inner-join on match_id so row counts match
         aligned = t1_df[["match_id", "result"]].merge(
-            t2_df.rename(columns={
+            t2_df[["match_id", "prob_home", "prob_draw", "prob_away"]].rename(columns={
                 "prob_home": "t2_home",
                 "prob_draw": "t2_draw",
                 "prob_away": "t2_away",

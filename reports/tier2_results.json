@@ -1,0 +1,42 @@
+{
+  "split": {
+    "train": 2022,
+    "val": 2023,
+    "test": 2024
+  },
+  "n_features": 48,
+  "n_tier2_active": 14,
+  "tier2_features": [
+    "home_formation_win_rate",
+    "away_formation_win_rate",
+    "home_formation_change",
+    "away_formation_change",
+    "home_lineup_strength",
+    "away_lineup_strength",
+    "lineup_strength_diff",
+    "home_key_player_available",
+    "away_key_player_available",
+    "home_lineup_deviation",
+    "away_lineup_deviation",
+    "home_avg_fatigue",
+    "away_avg_fatigue",
+    "fatigue_diff"
+  ],
+  "results": [
+    {
+      "model": "Logistic Regression",
+      "log_loss": 1.0289399995869941,
+      "brier": 0.19900199020242468
+    },
+    {
+      "model": "XGBoost",
+      "log_loss": 1.0149080417812832,
+      "brier": 0.2022828341021552
+    },
+    {
+      "model": "Bookmaker B365",
+      "log_loss": 0.9707576661637081,
+      "brier": 0.19288793934551052
+    }
+  ]
+}

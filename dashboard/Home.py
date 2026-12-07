@@ -116,7 +116,7 @@ if logreg:
         f"{logreg['log_loss']:.4f}",
         help="Log loss (lower = better)",
     )
-    col_lr.caption(f"Brier: {logreg['brier_score']:.4f}")
+    col_lr.caption(f"Brier: {logreg.get('brier_score', logreg.get('brier', 0)):.4f}")
 
 if xgb:
     delta_vs_bm = (
@@ -130,7 +130,7 @@ if xgb:
         delta_color="inverse",
         help="Log loss (lower = better)",
     )
-    col_xgb.caption(f"Brier: {xgb['brier_score']:.4f}")
+    col_xgb.caption(f"Brier: {xgb.get('brier_score', xgb.get('brier', 0)):.4f}")
 
 if bm:
     col_bm.metric(
@@ -138,7 +138,7 @@ if bm:
         f"{bm['log_loss']:.4f}",
         help="Log loss implied from Bet365 odds",
     )
-    col_bm.caption(f"Brier: {bm['brier_score']:.4f}")
+    col_bm.caption(f"Brier: {bm.get('brier_score', bm.get('brier', 0)):.4f}")
 
 # ---------------------------------------------------------------------------
 # Tier 2 status / metrics

@@ -46,3 +46,4 @@ notebooks/.ipynb_checkpoints/
 *.pdf
 *.md
 _make_slides.py
+!DEMO_SCRIPT.md

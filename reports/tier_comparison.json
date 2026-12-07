@@ -1,0 +1,62 @@
+{
+  "test_season": 2024,
+  "n_matches": 380,
+  "tier1_xgb": {
+    "model": "Tier 1 XGBoost",
+    "log_loss": 1.0200958033657423,
+    "brier": 0.20343526114516663
+  },
+  "tier2_xgb": {
+    "model": "Tier 2 XGBoost",
+    "log_loss": 1.0149080426931476,
+    "brier": 0.20228282583480792
+  },
+  "per_class_t1": {
+    "H": 0.6284864332288368,
+    "D": 0.5636952244429175,
+    "A": 0.5949226471794122
+  },
+  "per_class_t2": {
+    "H": 0.6235383832948532,
+    "D": 0.5683597645486715,
+    "A": 0.5863697495880787
+  },
+  "per_class_delta": {
+    "H": 0.004948049933983567,
+    "D": -0.0046645401057540115,
+    "A": 0.008552897591333486
+  },
+  "bootstrap": {
+    "observed_delta_log_loss": 0.005187760672594743,
+    "p_value": 0.283,
+    "ci_95_lower": -0.011353558573558386,
+    "ci_95_upper": 0.019915738370871683,
+    "n_bootstrap": 1000,
+    "significant_at_05": false
+  },
+  "betting_simulation": [
+    {
+      "model": "Tier 1 XGBoost",
+      "n_bets": 380,
+      "n_wins": 195,
+      "win_rate_pct": 51.31578947368421,
+      "total_staked": 380.0,
+      "total_pnl": -34.28000000000003,
+      "roi_pct": -9.021052631578955
+    },
+    {
+      "model": "Tier 2 XGBoost",
+      "n_bets": 380,
+      "n_wins": 197,
+      "win_rate_pct": 51.84210526315789,
+      "total_staked": 380.0,
+      "total_pnl": -33.160000000000025,
+      "roi_pct": -8.72631578947369
+    }
+  ],
+  "bookmaker": {
+    "model": "Bookmaker B365",
+    "log_loss": 0.9707576661637081,
+    "brier": 0.19288793934551052
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "active_features": [
+    "home_elo",
+    "away_elo",
+    "elo_diff",
+    "home_form5_win_rate",
+    "home_form5_draw_rate",
+    "home_form5_loss_rate",
+    "away_form5_win_rate",
+    "away_form5_draw_rate",
+    "away_form5_loss_rate",
+    "home_form10_win_rate",
+    "home_form10_draw_rate",
+    "home_form10_loss_rate",
+    "away_form10_win_rate",
+    "away_form10_draw_rate",
+    "away_form10_loss_rate",
+    "home_home_win_rate",
+    "away_away_win_rate",
+    "home_rest_days",
+    "away_rest_days",
+    "rest_days_diff",
+    "home_points",
+    "home_position",
+    "home_goal_diff",
+    "away_points",
+    "away_position",
+    "away_goal_diff",
+    "points_diff",
+    "home_ppg_last5",
+    "away_ppg_last5",
+    "ppg_diff",
+    "h2h_home_win_rate",
+    "h2h_draw_rate",
+    "h2h_away_win_rate",
+    "h2h_total"
+  ],
+  "dropped_features": [
+    "home_xg5_for_avg",
+    "home_xg5_against_avg",
+    "away_xg5_for_avg",
+    "away_xg5_against_avg"
+  ],
+  "zeroed_features": [
+    "home_elo",
+    "away_elo",
+    "away_form5_win_rate",
+    "away_form5_loss_rate",
+    "home_form10_win_rate",
+    "away_away_win_rate",
+    "home_rest_days",
+    "away_rest_days",
+    "away_points",
+    "points_diff",
+    "home_ppg_last5",
+    "away_ppg_last5",
+    "ppg_diff"
+  ],
+  "label_order": [
+    "H",
+    "D",
+    "A"
+  ],
+  "n_train_samples": 1140,
+  "lasso_c": 0.1,
+  "trained_on_seasons": [
+    2022,
+    2023,
+    2024
+  ]
+}
