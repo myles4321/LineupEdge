@@ -40,3 +40,10 @@ notebooks/.ipynb_checkpoints/
 .vscode/
 .idea/
 *.swp
+
+# Presentation files
+*.pptx
+*.pdf
+*.md
+_make_slides.py
+!DEMO_SCRIPT.md
